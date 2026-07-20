@@ -17,7 +17,7 @@ show, since there's no fixed window to track, just a wallet balance. If
 you're on pay-as-you-go, this app has nothing to poll for you.
 
 <p align="center">
-  <img src="assets/icon.png" width="100" alt="MiniMax logo">
+  <img src="assets/screenshot.png" width="360" alt="MinimaxUsageBar menu bar icon and popover showing per-model usage">
 </p>
 
 ## Install
