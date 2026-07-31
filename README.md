@@ -4,8 +4,8 @@
 ![license](https://img.shields.io/badge/license-MIT-lightgrey)
 
 So I asked Claude if anyone's built a live api usage tracker for the MiniMax token plan that 
-sits in your menubar, and when I alt tabbed back it returned with this app fully built. 
-It works well, thought I would share it for anyone also looking for this.
+sits in your menubar, and when I alt tabbed back it returned with a fully functional tracker. 
+After making a few tweaks and and polish thought I would share it for anyone also looking for this.
 
 A macOS menu bar app showing your MiniMax Coding Plan (Token Plan) usage at a
 glance — colored by how much you've used, click for a per-model breakdown.
